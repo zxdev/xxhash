@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="234" viewBox="0 0 860 234" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="233" rx="10" fill="#0e1116" stroke="#343b4a" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#f2f4f7" stroke-opacity="0.72" stroke-width="1.5"/>
+    <rect x="0" y="0" width="32" height="2" fill="#38bdf8"/>
+    <text x="0" y="24" fill="#f2f4f7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600">XXH64 DIGEST PIPELINE (XXHASH.GO)</text>
+    <text x="820" y="24" text-anchor="end" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.0">77 LINES · ZERO IMPORTS</text>
+    <line x1="0" y1="35.5" x2="820" y2="35.5" stroke="#343b4a" stroke-width="1"/>
+    <rect x="0.5" y="54.5" width="156.0" height="73" rx="6" fill="#1b202b" fill-opacity="0.45" stroke="#343b4a" stroke-width="1"/>
+    <rect x="12.0" y="54" width="24" height="2" fill="#38bdf8"/>
+    <text x="12.0" y="72" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">01</text>
+    <text x="78.5" y="90" text-anchor="middle" fill="#f2f4f7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">INPUT</text>
+    <text x="78.5" y="107" text-anchor="middle" fill="#c2c7d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Sum([]byte)</text>
+    <text x="78.5" y="120" text-anchor="middle" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">SSum(string)</text>
+    <line x1="161.0" y1="91.0" x2="211.0" y2="91.0" stroke="#4c5568" stroke-width="1.25"/>
+    <polygon points="211.0,87.5 217.0,91.0 211.0,94.5" fill="#38bdf8"/>
+    <text x="188.0" y="83.0" text-anchor="middle" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">READ</text>
+    <rect x="221.5" y="54.5" width="156.0" height="73" rx="6" fill="#7da6f5" fill-opacity="0.07" stroke="#7da6f5" stroke-width="1.5"/>
+    <rect x="233.0" y="54" width="24" height="2" fill="#7da6f5"/>
+    <text x="233.0" y="72" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">02</text>
+    <text x="299.5" y="90" text-anchor="middle" fill="#f2f4f7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">32B STRIPES</text>
+    <text x="299.5" y="107" text-anchor="middle" fill="#c2c7d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">4x v1..v4 lanes</text>
+    <text x="299.5" y="120" text-anchor="middle" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">inline u64 LE</text>
+    <line x1="382.0" y1="91.0" x2="432.0" y2="91.0" stroke="#4c5568" stroke-width="1.25"/>
+    <polygon points="432.0,87.5 438.0,91.0 432.0,94.5" fill="#7da6f5"/>
+    <text x="409.0" y="83.0" text-anchor="middle" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">MERGE</text>
+    <rect x="442.5" y="54.5" width="156.0" height="73" rx="6" fill="#1b202b" fill-opacity="0.45" stroke="#343b4a" stroke-width="1"/>
+    <rect x="454.0" y="54" width="24" height="2" fill="#b6a4f5"/>
+    <text x="454.0" y="72" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">03</text>
+    <text x="520.5" y="90" text-anchor="middle" fill="#f2f4f7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">TAIL</text>
+    <text x="520.5" y="107" text-anchor="middle" fill="#c2c7d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">8B / 4B / 1B</text>
+    <text x="520.5" y="120" text-anchor="middle" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">remaining bytes</text>
+    <line x1="603.0" y1="91.0" x2="653.0" y2="91.0" stroke="#4c5568" stroke-width="1.25"/>
+    <polygon points="653.0,87.5 659.0,91.0 653.0,94.5" fill="#b6a4f5"/>
+    <text x="630.0" y="83.0" text-anchor="middle" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">MIX</text>
+    <rect x="663.5" y="54.5" width="156.0" height="73" rx="6" fill="#1b202b" fill-opacity="0.45" stroke="#343b4a" stroke-width="1"/>
+    <rect x="675.0" y="54" width="24" height="2" fill="#34d399"/>
+    <text x="675.0" y="72" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">04</text>
+    <text x="741.5" y="90" text-anchor="middle" fill="#f2f4f7" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">AVALANCHE</text>
+    <text x="741.5" y="107" text-anchor="middle" fill="#c2c7d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">3x shift-mul</text>
+    <text x="741.5" y="120" text-anchor="middle" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">return uint64</text>
+    <circle cx="5" cy="148" r="3" fill="#34d399"/>
+    <text x="16" y="152" fill="#c2c7d1" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11">implements 64-bit XXH64 with no stdlib imports and no hash.Hash allocation</text>
+    <line x1="0" y1="170.75" x2="820" y2="170.75" stroke="#f2f4f7" stroke-opacity="0.72" stroke-width="1.5"/>
+    <text x="0" y="192" fill="#9aa1ae" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">FIG 1 — 4-LANE 32-BYTE STRIPE ACCUMULATION, TAIL CONSUMPTION, AND 3-ROUND FINAL AVALANCHE</text>
+  </g>
+</svg>
