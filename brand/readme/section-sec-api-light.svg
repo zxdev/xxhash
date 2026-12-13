@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="89" rx="10" fill="#fafafa" stroke="#d0d4dc" stroke-opacity="0.55"/>
+  <g transform="translate(20, 14)">
+    <line x1="0" y1="0.75" x2="820" y2="0.75" stroke="#181a1f" stroke-opacity="0.72" stroke-width="1.5"/>
+    <rect x="0" y="0" width="36" height="2" fill="#036688"/>
+    <text x="0" y="23" fill="#036688" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">01</text>
+    <text x="23.8" y="23" fill="#555964" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">/</text>
+    <text x="37.8" y="23" fill="#555964" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2">PACKAGE SIGNATURES</text>
+    <text x="820" y="23" text-anchor="end" fill="#555964" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">GITHUB.COM/ZXDEV/XXHASH</text>
+    <text x="0" y="51" fill="#181a1f" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700">API</text>
+  </g>
+</svg>

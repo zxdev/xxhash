@@ -1,0 +1,106 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grassclaw/markframe/main/spec.schema.json",
+  "extends": "../theme.json",
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "xxhash",
+    "eyebrow": "ZXDEV  ·  ZERO-IMPORT XXH64  ·  v1.5.1",
+    "headline": [
+      "64-bit xxHash in Go,",
+      "zero imports at all."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": "Minimalist 77-line pure Go XXH64 with no standard library imports and no hash.Hash interface overhead — just Sum([]byte) and SSum(string).",
+    "chips": [
+      { "label": "Go 1.15+", "accent": "cyan" },
+      { "label": "v1.5.1", "accent": "blue" },
+      { "label": "0 Imports", "accent": "teal" },
+      { "label": "MIT", "accent": "violet" }
+    ],
+    "schematic": {
+      "title": "XXH64 PIPELINE",
+      "left": { "title": "BYTES", "sub": "[]byte" },
+      "center": { "title": "4-LANE", "sub1": "32B stripes", "sub2": "inline u64" },
+      "right": { "title": "DIGEST", "sub": "uint64" },
+      "status": "0 stdlib imports · 77 lines",
+      "status_accent": "teal"
+    }
+  },
+  "nav": [
+    { "label": "API", "url": "#api", "accent": "cyan" },
+    { "label": "Source (xxhash.go)", "url": "xxhash.go", "accent": "blue" },
+    { "label": "pkg.go.dev ↗", "url": "https://pkg.go.dev/github.com/zxdev/xxhash", "accent": "teal" },
+    { "label": "License", "url": "LICENSE", "accent": "violet" }
+  ],
+  "cards": [
+    {
+      "eyebrow": "TWO FUNCTIONS  ·  77 LINES",
+      "title": "Sum & SSum Entry Points",
+      "accent": "cyan",
+      "url": "xxhash.go",
+      "lines": "Direct uint64 XXH64 hashing over []byte or string with inline little-endian u64/u32 reads and compiler BCE hints.",
+      "footer": "XXHASH.GO  ·  SUM / SSUM"
+    },
+    {
+      "eyebrow": "ZERO IMPORTS  ·  NO HASH.HASH",
+      "title": "Zero Dependency Surface",
+      "accent": "teal",
+      "url": "go.mod",
+      "lines": "Zero standard-library imports and zero external requires; drops cleanly into hot-path hash structures like zxdev/kvs.",
+      "footer": "GO.MOD  ·  MIT LICENSE"
+    }
+  ],
+  "blocks": {
+    "xxhash-pipeline": {
+      "type": "diagram",
+      "variant": "schematic",
+      "title": "XXH64 DIGEST PIPELINE (XXHASH.GO)",
+      "meta": "77 LINES · ZERO IMPORTS",
+      "caption": "FIG 1 — 4-LANE 32-BYTE STRIPE ACCUMULATION, TAIL CONSUMPTION, AND 3-ROUND FINAL AVALANCHE",
+      "nodes": [
+        {
+          "title": "INPUT",
+          "sub1": "Sum([]byte)",
+          "sub2": "SSum(string)",
+          "accent": "cyan",
+          "arrow_label": "READ"
+        },
+        {
+          "title": "32B STRIPES",
+          "sub1": "4x v1..v4 lanes",
+          "sub2": "inline u64 LE",
+          "accent": "blue",
+          "highlight": true,
+          "arrow_label": "MERGE"
+        },
+        {
+          "title": "TAIL",
+          "sub1": "8B / 4B / 1B",
+          "sub2": "remaining bytes",
+          "accent": "violet",
+          "arrow_label": "MIX"
+        },
+        {
+          "title": "AVALANCHE",
+          "sub1": "3x shift-mul",
+          "sub2": "return uint64",
+          "accent": "teal"
+        }
+      ],
+      "status": "implements 64-bit XXH64 with no stdlib imports and no hash.Hash allocation",
+      "status_accent": "teal"
+    },
+    "sec-api": {
+      "type": "section",
+      "variant": "monograph",
+      "level": 2,
+      "anchor": "api",
+      "index": "01",
+      "eyebrow": "PACKAGE SIGNATURES",
+      "title": "API",
+      "meta": "GITHUB.COM/ZXDEV/XXHASH",
+      "accent": "cyan"
+    }
+  }
+}
